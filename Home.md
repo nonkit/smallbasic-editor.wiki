@@ -1,7 +1,7 @@
 Welcome to the nonkit/smallbasic-editor wiki!  This wiki will be used for SBO Community Virtual Hackathon and Japanese documents.
 
 # SBO Community Virtual Hackathon
-* [SBO Community Virtual Hackathon Code of Conduct](Code-of-Conduct)
+* [SBO Community Virtual Hackathon - Code of Conduct](Code-of-Conduct)
 
 ***
 
