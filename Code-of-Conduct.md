@@ -1,4 +1,4 @@
-# SBO Community Virtual Hackathon Code of Conduct
+# SBO Community Virtual Hackathon - Code of Conduct
 
 ## 1. Purpose
 
