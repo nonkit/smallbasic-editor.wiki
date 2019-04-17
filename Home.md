@@ -13,6 +13,6 @@ smallbasic-editor wiki へようこそ！
 * 未稿
 
 # 開発者向け
-* 未稿
+* [C# で Small Basic を作ろう](http://csharp.nonkit.com/)（ブログ）
 
 
